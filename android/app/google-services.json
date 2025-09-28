@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "370060800731",
+    "project_id": "chatroomtrial-6a5d8",
+    "storage_bucket": "chatroomtrial-6a5d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:370060800731:android:dd56fcbffec0d24f4412fe",
+        "android_client_info": {
+          "package_name": "com.example.chatroom_trial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_b0tGHcCj_Gz2_n1EBaFuKyz5Y9LvRiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
